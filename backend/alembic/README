@@ -1,0 +1,10 @@
+LibraChat database migrations
+
+Run Alembic from backend/ after setting DATABASE_URL or SUPABASE_DATABASE_URL
+in the environment or backend/.env:
+
+    alembic upgrade head
+
+Create a reviewed migration for model changes with:
+
+    alembic revision --autogenerate -m "Describe schema change"

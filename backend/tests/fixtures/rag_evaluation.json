@@ -1,0 +1,36 @@
+[
+  {
+    "name": "python definition",
+    "question": "What is Python?",
+    "candidates": [
+      {"title": "Python Guide", "score": 0.91},
+      {"title": "Java Notes", "score": 0.42}
+    ],
+    "expected_relevant_resources": ["Python Guide"],
+    "expected_irrelevant_resources": ["Java Notes"],
+    "expected_behavior": "answer_from_context"
+  },
+  {
+    "name": "multiple matching resources",
+    "question": "How do Python and its syllabus relate?",
+    "candidates": [
+      {"title": "Python Guide", "score": 0.87},
+      {"title": "Python Syllabus", "score": 0.79},
+      {"title": "Java Notes", "score": 0.43}
+    ],
+    "expected_relevant_resources": ["Python Guide", "Python Syllabus"],
+    "expected_irrelevant_resources": ["Java Notes"],
+    "expected_behavior": "answer_from_context"
+  },
+  {
+    "name": "unavailable sports result",
+    "question": "Who won yesterday's football match?",
+    "candidates": [
+      {"title": "Python Guide", "score": 0.18},
+      {"title": "Java Notes", "score": 0.11}
+    ],
+    "expected_relevant_resources": [],
+    "expected_irrelevant_resources": ["Python Guide", "Java Notes"],
+    "expected_behavior": "no_library_context"
+  }
+]
